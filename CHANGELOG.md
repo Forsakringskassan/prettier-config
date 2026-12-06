@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 3.7.17 (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** update dependency prettier to v3.10.2 431e77f
+
 ## 3.7.16 (2026-11-21)
 
 ### Bug Fixes
