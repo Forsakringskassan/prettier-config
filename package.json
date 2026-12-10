@@ -47,7 +47,7 @@
     "@forsakringskassan/eslint-config": "15.14.9",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
     "@forsakringskassan/eslint-config-typescript-typeinfo": "15.14.0",
-    "@html-validate/release-scripts": "7.7.0",
+    "@html-validate/release-scripts": "7.8.0",
     "@tsconfig/node22": "22.0.7",
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "22.20.7",
