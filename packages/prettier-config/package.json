@@ -1,6 +1,6 @@
 {
   "name": "@forsakringskassan/prettier-config",
-  "version": "3.7.17",
+  "version": "3.7.18",
   "description": "FK Prettier Config",
   "keywords": [
     "prettier"
