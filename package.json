@@ -1,6 +1,6 @@
 {
   "name": "@forsakringskassan/prettier-config-monorepo",
-  "version": "3.7.19",
+  "version": "3.7.20",
   "private": true,
   "description": "FK Prettier Config Monorepo",
   "keywords": [

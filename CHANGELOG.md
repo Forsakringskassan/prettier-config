@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 3.7.20 (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update dependency sort-package-json to v4.2.1 c889426
+
 ## 3.7.19 (2026-12-23)
 
 ### Bug Fixes
