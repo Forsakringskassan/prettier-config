@@ -23,4 +23,4 @@ jobs:
               uses: ./
             - name: ESLint
               if: success() || failure()
-              uses: Forsakringskassan/eslint-config@b277af82d0c2192648e86ef791ef078c816ff9de # v15.15.5
+              uses: Forsakringskassan/eslint-config@1845e6db8c7ac68bc46d3dba3867badfe5b9fcab # v15.15.8
